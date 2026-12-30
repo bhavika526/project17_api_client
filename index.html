@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive typed API dashboard built using TypeScript and Fetch API.">
+  <title>Typed API Client Dashboard</title>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <h1>Typed API Client</h1>
+      <p>Explore users and posts using TypeScript Fetch API</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="intro">
+      <h2>API Dashboard</h2>
+      <p>Fetch real-time sample data from JSONPlaceholder.</p>
+
+      <div class="buttons">
+        <button id="usersBtn" type="button">Load Users</button>
+        <button id="postsBtn" type="button">Load Posts</button>
+      </div>
+    </section>
+
+    <p id="status" class="status" role="status" aria-live="polite">
+      Click a button to load API data.
+    </p>
+
+    <section>
+      <h2 id="sectionTitle">API Results</h2>
+      <div id="results" class="results"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Created using HTML, CSS, TypeScript and Fetch API</p>
+  </footer>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
